@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: liquibase/changelog/16-07-2025-01-create-student-table.yml
+  - include:
+      file: liquibase/changelog/16-07-2025-02-create-lesson-table.yml
+  - include:
+      file: liquibase/changelog/16-07-2025-03-create-studentlesson-table.yml
+  - include:
+      file: liquibase/changelog/16-07-2025-04-create-user-table.yml
